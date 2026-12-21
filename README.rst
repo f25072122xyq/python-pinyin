@@ -275,3 +275,7 @@ __ https://github.com/wolfgitpr/csharp-pinyin
 .. _#109: https://github.com/mozillazg/python-pinyin/issues/109
 .. _#259: https://github.com/mozillazg/python-pinyin/issues/259
 .. _#284: https://github.com/mozillazg/python-pinyin/issues/284
+HSK Teaching Example (added by f25072122xyq):
+>>> from pypinyin import pinyin, Style
+>>> pinyin('愚公移山', style=Style.TONE3)
+[['yu2'], ['gong1'], ['yi2'], ['shan1']]
